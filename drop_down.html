@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<h1>Drop Down table</h1>
+</head>
+<body>
+    <p>-->A dropdown list allows users to select one option from a list of choices.</p>
+    <pre>It is created using:
+select → creates the dropdown
+option → defines the items in the dropdown</pre>
+<p>Here we use disabled option to user can,t select the opt</p>
+
+<select>
+    <option disabled selected>----Select Date----</option>
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+    <option>6</option>
+    <option>7</option>
+    <option>8</option>
+</select>
+
+<select>
+    <option disabled selected>----Select Date----</option>
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+    <option>6</option>
+    <option>7</option>
+    <option>8</option>
+    <option>9</option>
+      <option>10</option>
+       <option>11</option>
+        <option>12</option>
+</select>
+
+<select>
+    <option disabled selected>----Select Month----</option>
+    <option>2021</option>
+    <option>2022</option>
+    <option>2023</option>
+    <option>2024</option>
+    <option>2025</option>
+    <option>2026</option>
+    <option>2027</option>
+    <option>2028</option>
+     
+</select>
+
+<h3>To select Multiple</h3>
+<select multiple>
+
+    <option>HTML</option>
+    <option>CSS</option>
+    <option>JavaScript</option>
+
+</select>
+<h3>Grouping option</h3>
+<select>
+    <optgroup type="text" label="frontend">
+        <option disabled >---Select ui---</option>
+        <option>html</option>
+        <option>CSS</option>
+        <option>java script</option>
+    </optgroup>
+</select >
+
+<select > 
+    <optgroup type="text" label="Backend">
+        <option disabled selected>---Select BE---</option>
+        <option>Js</option>
+        <option>Mysql</option>
+        <option>Server Sql</option>
+    </optgroup>
+</select>
+
+
+<h4>Datalist-->a list of suggested options for an input field.</h4>
+<pre>Unlike a dropdown (select):
+
+Users can select a suggestion OR
+Type their own value</pre>
+<input type="text" placeholder="Countries" list="Countries">
+<datalist id="Countries">
+    <option>India</option>
+    <option>Europe</option>
+    <option>Austria</option>
+    <option>England</option>
+    <option>Island</option>
+    <option>Canada</option>
+</datalist>
+
+<input type="text" placeholder="Technologies" list="Tech">
+<datalist id="Tech">
+    <option>Java</option>
+    <option>Python</option>
+    <option>.net</option>
+    <option>Android</option>
+    <option>Data analytics</option>
+    <option>AI</option>
+</datalist>
+</body>
+</html>

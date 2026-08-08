@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1>&lt;form&gt;</h1>
+</head>
+<body>
+    <p>--used to collect user input ans send it to a server for processing</p> 
+    <p>we use the below tags in form</p>
+    <b>label-->like title/heading of the input box</b>
+    <b>input-->to create input box</b>
+    <b>div</b>
+    <b>textarea--> for create a box but it allows multiple lines i textarea box</b>
+    <HR>
+    <p>here we will use <b> attributes like </b></p>
+    <p>here place holder for what you want to enter in input box --</p>
+    <p>name : to send it to server we need to use name</p>
+    <h3> Let's create an registration form</h3>
+    <form>
+        <div>
+            <label>USER NAME</label>
+        </div>
+<!-- here place holder for what you want to enter in input box -->
+ <!-- name : to send it to server we need to use name -->
+        <div>
+            <input type="text" placeholder="Enter username" name="username" min="5" max="10" required>
+        </div>
+
+        <div>
+            <label>PASSWORD</label>
+        </div>
+
+        <div>
+            <input type="password" placeholder="Enter Password" name="password" required>
+        </div>
+
+        <div>
+            <label>EMAIL ADDRESS</label>
+        </div>
+
+        <DIV>
+            <input type="email" placeholder="Enter email" name="email">
+        </DIV>
+
+        <div>
+            <label>PHONE NUMBER</label>
+        </div>
+
+        <div>
+            <input type="number" placeholder="Enter your number" name="phome ">
+        </div>
+
+        <div>
+            <label>GENDER</label>
+        </div>
+
+        <DIV>
+            <input type="radio" name="gender" value="male">checked<label>
+                male
+            </label>
+             <input type="radio" name="gender" value="female"><label>female</label>
+             <input type="radio" name="gender" value="other"><label>other</label>
+        </DIV>
+
+        <div>
+            <label>COURESE</label>
+        </div>
+
+        <div>
+            <input type="checkbox" name="course" value="Java" ><label>Java</label>
+            <input type="checkbox" name="course" value="Python" ><label>Python</label>
+            <input type="chckbox" name="course" value="UI" ><label>UI</label>
+
+        </div>
+
+        <div>
+            <label>
+                DATE OF BIRTH
+            </label>
+        </div>
+
+        <div>
+            <input TYPE="DATE">
+        </div>
+
+        <DIV>
+            <label>Time</label>
+        </DIV>
+
+        <div>
+            <input type="time">
+        </div>
+
+        <div>
+            <label>
+                AGE
+            </label>
+        </div>
+
+        <DIV>
+            <input type="range" min="18" max="100">
+        </DIV>
+
+        <div>
+            <label>
+                UPLOAD A FILE
+            </label>
+            </div>
+            <DIV>
+                <INPUT TYPE="FILE" MULTIPLE>
+            </DIV>
+
+            <div>
+                <label>ABOUT YOUR SELF</label>
+            </div>
+        
+            <DIV>
+                <textarea placeholder="Enter your self" cols="30" rows="15" max="100"></textarea>
+            </DIV>
+
+            <div>
+                <input type="submit">
+                <input type="reset">
+            </div>
+    </form>
+</body>
+</html>

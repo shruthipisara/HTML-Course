@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1>ordered list</h1>
+</head>
+<body>
+    <p>ordered list along with it conatains child tag is &lt;li&gt;list of items</p>
+    <p>by default it starts with numbers</p>
+    <ol>
+        <li>pencil</li>
+        <li>book</li>
+        <li>sharpner</li>
+        <li>pen</li>
+        <li>markers</li>
+    </ol>
+<h1> it contain attributes <p>type and start</p></h1>
+<p>type-->it is for in which order we prefer like a,A,1, i,&I</p>
+<p>lets see an example</p>
+<ol type="a">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<ol type="A">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<ol type="i">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<ol type="I">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+
+<p>if we start from 5,d,101,...</p>
+<p>by using <b>start attribute</b> we can start from requirements</p>
+<p>this start only accepts the numbers</p>
+<p>lets see</p>
+
+<ol start="101">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<ol start="501">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<ol start="5">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<p>here if we want to start from d then the sequence no of d = 4 rright </p>
+<p>to understanding we should mention type=a then start =4 it indicates the alphabet "d" for roman numbers too</p>
+
+<ol type="a" start="4">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<ol type="i" start="10">
+    <li>html</li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+
+<p>if client has 30 items we have to take type a after completion of 26 it starts like</p>
+<p><b>aa...az,ab...</b></p>
+
+<h2>order list can supports the nested list</h2>
+<p>let's see an example :</p>
+    <ol>Frontend
+    <li>html
+        <ol type="i">
+            <li>html version 1.0 </li>
+            <li>html version 2.0 </li>
+            <li>html version 3.0 </li>
+            <li>html version 4.0 </li>
+            <li>html version 5.0 </li>
+        </ol>
+    </li>
+    <li>css</li>
+    <li>js</li>
+    <li>bootstrap</li>
+    <li>react</li>
+</ol>
+<ol type="a">Backend
+    <li>python</li>
+    <li>Advance python</li>
+    <li>django</li>
+</ol>
+<ol type="A">Database
+    <li>oracle</li>
+    <li>sql-server</li>
+    <li>mysql</li>
+</ol>
+
+<h1>unordered list</h1>
+<p>unorder list doesn,t contain the sequence by default it it give symbols disc(.)</p>
+<p>lets see an example</p>
+<ul>
+    <li>Shruthi</li>
+    <li>sony</li>
+    <li>pinky</li>
+    <li>araha</li>
+</ul>
+
+<p>attributes that includes type = "disc,circle,square"</p>
+<p>let's is an example</p>
+<ul type="disc">
+    <li>Shruthi</li>
+    <li>sony</li>
+    <li>pinky</li>
+    <li>araha</li>
+</ul>
+
+<ul type="circle">
+    <li>Shruthi</li>
+    <li>sony</li>
+    <li>pinky</li>
+    <li>araha</li>
+</ul>
+
+<ul type="square">
+    <li>Shruthi</li>
+    <li>sony</li>
+    <li>pinky</li>
+    <li>araha</li>
+</ul>
+
+<p>here we will the mixed type of list that includes order and unordered</p>
+    
+<ol>
+    <li>Frontend
+        <ul>
+            <li>html
+                <ol type="i">
+                    <li>html version 1.0</li>
+                    <li>html version 2.0</li>
+                    <li>html version 3.0</li>
+                    <li>html version 4.0</li>
+                    <li>html version 5.0</li>
+                </ol>
+            </li>
+            <li>css</li>
+            <li>js</li>
+            <li>react</li>
+            <li>bootstrap</li>
+        </ul>
+    </li>
+    <li>Full Stack that includes
+        <ul type="square">
+            <li>Python Full Stack</li>
+            <li>Java Full Stack</li>
+        </ul>
+    </li>
+    <li>Names
+        <ol type="a">
+            <li>Shruthi</li>
+            <li>sony</li>
+            <li>pinky</li>
+        </ol>
+    </li>
+</ol>
+
+<h1>define list-->is used to display terms/names and their descriptions/meanings</h1>
+<p>this define list dl tag along with dt-data term,dd-define data</p>
+<dl>
+    <p>Abbrevations--mostly used to abbrevations</p>
+    <dt>Html
+        <dd>Hyper text Markup language</dd>
+    </dt>
+    <dt>CSS
+        <dd>
+            cascading style sheets
+        </dd>
+        
+    </dt>
+    <dt>js
+        <dd>Java Script</dd>
+    </dt>
+</dl>
+</body>
+</html>

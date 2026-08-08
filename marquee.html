@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h2>&lt;marquee&gt; tsg for used to create <b>moving/scrolling text or images</b> on a webpage</h2>
+</head>
+<body>
+    <marquee>Welecome to the world</marquee>
+
+    <h3>Behavior Attribute-->The behavior attribute controls how the marquee moves.</h3>
+    <p><b>scroll</b> Text moves continously , scroll is the default attribute for behavior</p>
+    <marquee behavior="scroll"> Frontend contains </marquee>
+
+    <p><b>slide--></b> moves onces and stop</p>
+    <marquee behavior="slide">Hyper Text Markup Language</marquee>
+
+    <p><b>alternate--></b> text bounces and back</p>
+    <marquee behavior="alternate">cascading style sheets</marquee>
+
+    <h2>marquee-->on images</h2>
+    <p>here we had used some attributes like scrollamount</p>
+    <p>SCROLLAMOUNT-->to control the speed</p>
+    <marquee behavior="alternate" scrollamount="10">
+    <img src="images/place5.jpg" width="100px" height="100px">
+    <img src="images/image3.jpg" width="100px" height="100px">
+    <img src="images/food2.jpg" width="100px" height="100px">
+    </marquee>
+
+    <h3>Let apply on the paragarph </h3>
+    <p>DIRECTION-->Left  right,top down</p>
+    <p>onmouseover-->when we keep mouse on text it will stop </p>
+    <p>onmouseout-->when we kept mouse outside of the para or text it start scrolling</p>
+    <marquee width="600px" height="800px" scrollamount="20" direction="up" onmouseover="this.stop()" 
+    onmouseout="this.start()" bgcolor="lightpink" style="padding:20px;border-radius:10px;">
+
+        <p align="justify">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit suscipit quam cupiditate illo, blanditiis quisquam! 
+            Explicabo odio repellat reprehenderit voluptatum impedit velit, magnam quos repellendus obcaecati autem! Quam tenetur 
+            ratione natus obcaecati in. Quod, amet! Libero aliquid minima voluptatibus eos obcaecati deleniti, repellendus, esse dolor reiciendis, enim iste ducimus officiis?
+        </p>
+        <p align="justify">Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam ex deleniti eum. Ducimus eius iusto aspernatur,
+             temporibus explicabo quasi, ex vel dolorem quaerat modi, expedita exercitationem voluptas iure provident quos!
+        </p>
+        
+        <p align="justify">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias recusandae inventore maxime aliquam error minima! Omnis ipsum, ullam quam recusandae nihil nobis aut provident rerum.</p>
+
+    </marquee>
+
+</body>
+</html>

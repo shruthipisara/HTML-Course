@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+    <head>
+   <h1>Creating the tables</h1>
+    </head>
+    <body>
+<pre>A table that contains rows and columns it conttains:
+    1. &lt;table &gt;
+    2. &lt;thead &gt;(table head)
+    3. &lt;tr &gt;(table row)
+    &lt; td&gt;(data inside the rows)
+    AN example for the table
+</pre>>
+<table>
+
+    <tr>
+        <th>emp_ID</th>
+        <th>emp_Name</th>
+        <th>dept_No</th>
+        <th>Salary</th>
+    </tr>
+
+    <tr>
+    <td>101</td>
+    <td>shruthi</td>
+    <td>10</td>
+    <td>50k</td>
+    </tr>
+
+    <tr>
+
+        <td>102</td>
+        <td>sony</td>
+        <td>10</td>
+        <td>35k</td>
+    </tr>
+
+    <tr>
+        <td>103</td>
+        <td>pinky</td>
+        <td>20</td>
+        <td>25k</td>
+    </tr>
+
+    <tr>
+        <td>104</td>
+        <td>riya</td>
+        <td>20</td>
+        <td>30k</td>
+    </tr>
+
+    <tr>
+        <td>105</td>
+        <td>sana</td>
+        <td>20</td>
+        <td>25k</td>
+    </tr>
+
+</table>
+<h2>Including some attributes ans shortcuts</h2>
+<h3>Instead of entering manually tr andd td we can use td*4 and tr*3(based on the rows and col) </h3>
+<p>1.By default table borders are diabled we have to enable it bu using <b>Border = 1</b></p>
+<p>2. here by default table headings are aligned in center</p>
+<p>3. After adding border there is space in btw cells we can modify them by using
+    <pre>
+        cellspacing = 0px
+        cell padding = 200px
+        width, height bgcolor
+    </pre>
+Let's see the example:</p>
+<table border="1" cellspacing="0px" width="400px" height="300px" bgcolor="lightpink">
+    <tr>
+        <th>Std_ID</th>
+        <th>Std_Name</th>
+        <th>Branch</th>
+        <th>Std_Grade</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>shruthi</td>
+        <td>cse</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Sindhu</td>
+        <td>AI ML</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td>Bindhu</td>
+        <td>Civil</td>
+        <td>B</td>
+    </tr>
+
+    <tr>
+     <td>4</td>
+     <td>Nimmi</td>
+     <td>Mech</td>
+     <td>B</td>
+    </tr>
+
+    <tr>
+        <td>5</td>
+        <td>Isha</td>
+        <td>AIDS</td>
+        <td>A</td>
+    </tr>
+
+</table>
+
+<h3>From above table the data :</h3>
+<p>in rows or aligned to left now we want to make it center(whatever we want) give attribute to the tbody </p>
+<p>Align entire table to center give attribute in table tag</p>
+<p>the above body table the data is near to border for good visual we can use <b>Cellpadding</b></p>
+<p>Basically our table is divided into 
+    <pre>
+        Table head 
+        table body 
+Here when we want to make changes in data add attributes tbody for head add to thead
+So the headings of the table in thead tag
+The below body data in the body tag
+    </pre>
+</p>
+
+<table border="1" cellspacing="0px" width="400px" height="300px" bgcolor="lightpink" align="center">
+    
+    <thead>
+        <tr>
+        <th>Std_ID</th>
+        <th>Std_Name</th>
+        <th>Branch</th>
+        <th>Std_Grade</th>
+    </tr>
+    </thead>
+
+    <tbody align="center" bgcolor="lightgreen" >
+        <tr>
+        <td>1</td>
+        <td>shruthi</td>
+        <td>cse</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Sindhu</td>
+        <td>AI ML</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td>Bindhu</td>
+        <td>Civil</td>
+        <td>B</td>
+    </tr>
+
+    <tr>
+     <td>4</td>
+     <td>Nimmi</td>
+     <td>Mech</td>
+     <td>B</td>
+    </tr>
+
+    <tr>
+        <td>5</td>
+        <td>Isha</td>
+        <td>AIDS</td>
+        <td>A</td>
+    </tr>
+
+    </tbody>
+</table>
+
+<h3>Here we can change colors to each cell</h3>
+<p>Let's see an example</p>
+<table border="1" cellspacing="0px" width="400px" height="300px" bgcolor="lightpink" >
+    
+    <thead>
+        <tr>
+        <th>Std_ID</th>
+        <th>Std_Name</th>
+        <th>Branch</th>
+        <th>Std_Grade</th>
+    </tr>
+    </thead>
+
+    <tbody align="center" bgcolor="lightgreen" >
+        <tr>
+        <td>1</td>
+        <td bgcolor="white">shruthi</td>
+        <td>cse</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Sindhu</td>
+        <td>AI ML</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td bgcolor="yellow">Bindhu</td>
+        <td>Civil</td>
+        <td>B</td>
+    </tr>
+
+    <tr>
+     <td>4</td>
+     <td>Nimmi</td>
+     <td>Mech</td>
+     <td>B</td>
+    </tr>
+
+    <tr>
+        <td>5</td>
+        <td>Isha</td>
+        <td>AIDS</td>
+        <td>A</td>
+    </tr>
+
+    </tbody>
+</table>
+
+    </body>
+</html>
